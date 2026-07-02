@@ -1,0 +1,9 @@
+[project]
+name = "dust-front-rts-chinese"
+version = "0.1.0"
+description = "Chinese localization patch tool for Dust Front RTS Demo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "unitypy>=1.25.0",
+]

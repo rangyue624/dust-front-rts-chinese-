@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.python-version
+
+# Editor
+.idea/
+.vscode/
+
+# Unity assets (large files, don't track)
+*.assets
+*.assets.resS
+*.assets.bak
+*.assets.orig
+*.assets.patched
+*.resource
+
+# Output CSV files (generated, can be regenerated)
+output/*.csv
+output/
+
+# Game files
+*.exe
+*.dll
+*.json
